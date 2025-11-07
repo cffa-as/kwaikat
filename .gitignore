@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Cache directories
+nano_graphrag_cache*/
+*.cache
+
+# Node modules
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+
+# Sensitive files
+.env
+output.txt
+book.txt
+*.txt
+!requirements.txt
+!requirements-dev.txt
+
+# Model files (too large)
+models--*/
+
+# CSDN 文档不上传 GitHub
+README_CSDN.md
+
